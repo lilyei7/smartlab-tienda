@@ -1,36 +1,121 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏥 SmartLab Tienda - E-commerce Farmacéutico
 
-## Getting Started
+Una tienda en línea moderna para Smart Nova Pharmaceutical construida con Next.js 16, SQLite y autenticación automática de usuarios.
 
-First, run the development server:
+## ✨ Características
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- 🛒 **Carrito de compras inteligente** con sidebar responsivo
+- 🔐 **Registro automático** durante el checkout (sin fricción)
+- 👨‍💼 **Panel de administración** completo para gestión de pedidos
+- 📱 **Diseño responsivo** optimizado para móviles
+- 🎨 **UI moderna** con Tailwind CSS y Framer Motion
+- 🗄️ **Base de datos SQLite** con mejor-sqlite3
+- 🔒 **Autenticación JWT** segura
+- 📊 **Scraping automatizado** de productos desde el sitio web
+
+## 🚀 Tecnologías
+
+- **Framework**: Next.js 16 (App Router)
+- **Base de datos**: SQLite con mejor-sqlite3
+- **Autenticación**: JWT (jsonwebtoken)
+- **UI**: Tailwind CSS + Framer Motion
+- **Lenguaje**: TypeScript
+- **Scraping**: Python + Selenium
+
+## 🛠️ Instalación
+
+1. **Clona el repositorio**
+   ```bash
+   git clone https://github.com/lilyei7/smartlab-tienda.git
+   cd smartlab-tienda
+   ```
+
+2. **Instala dependencias**
+   ```bash
+   npm install
+   ```
+
+3. **Configura la base de datos**
+   ```bash
+   npm run dev
+   ```
+   La base de datos se inicializará automáticamente.
+
+4. **Crea un administrador** (opcional)
+   ```bash
+   node scripts/create-admin.js
+   ```
+
+5. **Inicia el servidor de desarrollo**
+   ```bash
+   npm run dev
+   ```
+
+## 📁 Estructura del Proyecto
+
+```
+smartlab-tienda/
+├── app/                    # Next.js App Router
+│   ├── admin/             # Panel de administración
+│   ├── api/               # API routes
+│   ├── auth/              # Páginas de autenticación
+│   └── orders/            # Páginas de pedidos
+├── components/            # Componentes React
+│   ├── cart/              # Componentes del carrito
+│   ├── products/          # Componentes de productos
+│   └── ui/                # Componentes de UI
+├── contexts/              # Contextos React
+├── lib/                   # Utilidades y configuración
+│   ├── auth.ts           # Autenticación JWT
+│   └── db/               # Configuración de base de datos
+├── public/               # Archivos estáticos
+└── scripts/              # Scripts de utilidad
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔧 Scripts Disponibles
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `npm run dev` - Inicia el servidor de desarrollo
+- `npm run build` - Construye la aplicación para producción
+- `npm run start` - Inicia el servidor de producción
+- `npm run lint` - Ejecuta ESLint
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🌐 Despliegue
 
-## Learn More
+La aplicación está lista para desplegar en Vercel, Netlify o cualquier plataforma que soporte Next.js.
 
-To learn more about Next.js, take a look at the following resources:
+### Variables de Entorno
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Crea un archivo `.env.local` con:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```env
+JWT_SECRET=tu_clave_secreta_muy_segura
+```
 
-## Deploy on Vercel
+## 📊 Características del E-commerce
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **43 productos** scrapeados automáticamente
+- **Registro automático** durante el checkout
+- **Pago contra entrega** (cash on delivery)
+- **Gestión de inventario** en tiempo real
+- **Panel administrativo** con métricas
+- **Responsive design** para todos los dispositivos
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contribuir
+
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+
+## 👨‍💻 Autor
+
+**Lilyei7** - [GitHub](https://github.com/lilyei7)
+
+---
+
+⭐ Si te gusta este proyecto, ¡dale una estrella!
